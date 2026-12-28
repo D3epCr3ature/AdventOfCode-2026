@@ -1,0 +1,16 @@
+ 1: hxxxxxxxh : SEED_LEN (8)
+ 2: hxxxxxxxhxx
+ 3: hxxxxxxxhxxxxx
+ 4: hxxxxxxxhxxxxxxxxx
+ 5: hxxxxxxxhxxxxxxxxxhxxxx : 2*SEED_LEN+2 (18)
+ 6: hxxxxxxxhxxxxxxxxxhxxxxxxhxxx 2*SEED_LEN+9 (25)
+ 7: hxxxxxxxhxxxxxxxxxhxxxxxxhxxxxxxxhxx (33)
+ 8: hxxxxxxxhxxxxxxxxxhxxxxxxhxxxxxxxhxxxxxxxxhx (42)
+ 9: hxxxxxxxhxxxxxxxxxhxxxxxxhxxxxxxxhxxxxxxxxhxxxxxxxxxh (52)
+10: hxxxxxxxhxxxxxxxxxhxxxxxxhxxxxxxxhxxxxxxxxhxxxxxxxxxhhxxxxxxxxx (53)
+11: hxxxxxxxhxxxxxxxxxhxxxxxxhxxxxxxxhxxxxxxxxhxxxxxxxxxhhxxxxxxxxxxxhxxxxxxxx (65)
+12: hxxxxxxxhxxxxxxxxxhxxxxxxhxxxxxxxhxxxxxxxxhxxxxxxxxxhhxxxxxxxxxxxhxxxxxxxxxxxxhxxxxxxx (78)
+13: hxxxxxxxhxxxxxxxxxhxxxxxxhxxxxxxxhxxxxxxxxhxxxxxxxxxhhxxxxxxxxxxxhxxxxxxxxxxxxhxxxxxxxxxxxxxhxxxxxx (92)
+14: hxxxxxxxhxxxxxxxxxhxxxxxxhxxxxxxxhxxxxxxxxhxxxxxxxxxhhxxxxxxxxxxxhxxxxxxxxxxxxhxxxxxxxxxxxxxhxxxxxxxhxxxxxxhxxxxx (100, 107)
+15: hxxxxxxxhxxxxxxxxxhxxxxxxhxxxxxxxhxxxxxxxxhxxxxxxxxxhhxxxxxxxxxxxhxxxxxxxxxxxxhxxxxxxxxxxxxxhxxxxxxxhxxxxxxhxxxxxxxxhxxxxxxhxxxx (116, 123)
+16: hxxxxxxxhxxxxxxxxxhxxxxxxhxxxxxxxhxxxxxxxxhxxxxxxxxxhhxxxxxxxxxxxhxxxxxxxxxxxxhxxxxxxxxxxxxxhxxxxxxxhxxxxxxhxxxxxxxxhxxxxxxhxxxxxxxxxhxxxxxxhxxx (133, 140)
